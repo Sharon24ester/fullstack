@@ -1,0 +1,77 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Container */
+.container {
+    width: 400px;
+    margin: auto;
+}
+
+/* List Styling */
+#studentList {
+    list-style: none;
+    padding: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Odd rows */
+#studentList li:nth-child(odd) {
+    background: #f7f9fc;
+}
+
+/* Even rows */
+#studentList li:nth-child(even) {
+    background: #d6eaf8;
+}
+
+#studentList li {
+    padding: 12px;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+#studentList li:hover {
+    background: #aed6f1;
+    transform: scale(1.02);
+}
+
+/* Form Styling */
+.form {
+    margin-top: 20px;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 150px;
+}
+
+/* Buttons */
+button {
+    padding: 10px 15px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2c80b4;
+}
